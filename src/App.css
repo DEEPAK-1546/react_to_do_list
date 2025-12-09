@@ -1,38 +1,87 @@
-.App {
+
+
+body {
+  background-color: #e6b3b3;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.todo-container {
+  width: 400px;
+  margin: 60px auto;
+  background: white;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.1);
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.todo-container h1 {
+  margin-bottom: 20px;
+  color: #222;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.todo-input {
+  padding: 10px;
+  width: 230px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.todo-input:focus {
+  border-color: #94b322;
+}
+
+.add-btn {
+  padding: 10px 15px;
+  background: #b7126d;
+  border: none;
+  border-radius: 6px;
   color: white;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 20px;
+  
 }
 
-.App-link {
-  color: #61dafb;
+.add-btn:hover {
+  background: #a4b8cd;
+   color: #007bff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.todo-list {
+  list-style: none;
+  padding-left: 10px;
+  margin-top: 25px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  background: #fafafa;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid #eee;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 15px;
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #d90404;
 }
